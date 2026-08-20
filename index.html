@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NEON SNAKE</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Press+Start+2P&display=swap"
+      rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="game-wrapper">
+      <h1 class="game-title">NEON SNAKE</h1>
+      <div class="score-row">
+        <div id="score">SCORE: 0</div>
+        <div id="high-score">BEST: 0</div>
+      </div>
+      <div class="canvas-frame">
+        <canvas id="game" width="480" height="480"></canvas>
+        <div id="game-over"></div>
+      </div>
+      <div class="dpad" aria-label="Direction controls">
+        <button class="dpad-btn dpad-up" data-dir="up" aria-label="Up">
+          &#9650;
+        </button>
+        <div class="dpad-middle">
+          <button class="dpad-btn dpad-left" data-dir="left" aria-label="Left">
+            &#9664;
+          </button>
+          <button
+            class="dpad-btn dpad-right"
+            data-dir="right"
+            aria-label="Right">
+            &#9654;
+          </button>
+        </div>
+        <button class="dpad-btn dpad-down" data-dir="down" aria-label="Down">
+          &#9660;
+        </button>
+      </div>
+    </div>
+    <script src="game.js"></script>
+  </body>
+</html>
